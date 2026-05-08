@@ -1,0 +1,61 @@
+/* Configuración general*/
+body {
+    font-family: 'times new roman', serif;
+    line-height: 1.6;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+    color: #333333;
+    background-color: #f4f7f6;
+}
+
+/* Encabezados */
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #2980b9;
+    margin-top: 30px;
+}
+
+/* Párrafos */
+p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* Imágenes */
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    max-width: 100%;
+}
+
+
+
+/* Frase destacada */
+blockquote {
+    margin: 20px 40px;
+    padding: 20px;
+    border-left: 8px solid #3498db;
+    background-color: #e8eff5;
+    font-style: italic;
+    color: #2c3e50;
+    font-size: 1.1em;
+}
+
+
+
+i {
+    color: #555555;
+}
+
+u {
+    text-decoration-color: #404c54;
+}
